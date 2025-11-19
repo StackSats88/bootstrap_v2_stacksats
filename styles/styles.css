@@ -69,6 +69,7 @@ The keyword !important declares higher priority over the specific style rules fo
   border: none !important;
 }
 
+
 .homepage-card img {
   width: 100%;
   height: 10rem;
